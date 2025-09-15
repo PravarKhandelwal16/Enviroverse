@@ -10,6 +10,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
     
+
+    
 </head>
 <body>
 
@@ -28,6 +30,12 @@
 
     <main>
         <section id="home" class="hero">
+            <div class="video-background">
+  <video autoplay muted loop playsinline id="hero-video">
+    <source src="earth.mp4" type="video/mp4">
+  </video>
+</div>
+<div class="content"></div>
             <div class="hero-content">
                 <h1>Welcome to EnviroVerse</h1>
                 <p>A gamified universe for environmental education. Learn, compete, and make a real-world impact.</p>
@@ -92,6 +100,8 @@
         <p>&copy; 2025 EnviroVerse. All rights reserved.</p>
     </footer>
 
+
     <script src="script.js"></script>
+    <script type="module" src="scene.js"></script> 
 </body>
 </html>
