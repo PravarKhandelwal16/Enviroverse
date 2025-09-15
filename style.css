@@ -1,0 +1,241 @@
+:root {
+    --primary-color: #2E8B57; /* Sea Green */
+    --secondary-color: #66CDAA; /* Medium Aquamarine */
+    --background-color: #F0FFF0; /* Honeydew */
+    --dark-bg-color: #2F4F4F; /* Dark Slate Gray */
+    --text-color: #333;
+    --light-text-color: #f1f1f1;
+    --white-color: #FFFFFF;
+    --font-family: 'Poppins', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--white-color);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 1rem 5%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+nav ul li {
+    margin-left: 2rem;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--primary-color);
+}
+
+.cta-button {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 0.6rem 1.2rem;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #256d45;
+    color: var(--white-color);
+}
+
+.hero {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white-color);
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.cta-button.large {
+    font-size: 1.1rem;
+    padding: 0.8rem 2.5rem;
+}
+
+.content-section {
+    padding: 4rem 5%;
+    text-align: center;
+}
+
+.content-section-dark {
+    padding: 4rem 5%;
+    text-align: center;
+    background-color: var(--dark-bg-color);
+    color: var(--light-text-color);
+}
+
+.content-section h2, .content-section-dark h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+.content-section-dark h2 {
+    color: var(--secondary-color);
+}
+
+
+.quiz-container {
+    background-color: var(--white-color);
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 600px;
+    margin: 2rem auto;
+    overflow: hidden;
+    text-align: left;
+}
+
+.quiz-header {
+    padding: 2rem;
+}
+
+.quiz-header h3 {
+    margin-bottom: 1.5rem;
+    font-size: 1.3rem;
+}
+
+.quiz-header ul {
+    list-style-type: none;
+}
+
+.quiz-header ul li {
+    margin: 1rem 0;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.quiz-header ul li label {
+    cursor: pointer;
+    margin-left: 0.5rem;
+}
+
+#submit-btn {
+    background-color: var(--primary-color);
+    border: none;
+    color: white;
+    display: block;
+    font-size: 1.2rem;
+    font-family: inherit;
+    width: 100%;
+    padding: 1.3rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#submit-btn:hover {
+    background-color: #256d45;
+}
+
+.multiplayer-container {
+    margin-top: 2rem;
+}
+.match-status {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+    min-height: 25px;
+}
+
+.leaderboard {
+    max-width: 700px;
+    margin: 2rem auto;
+    background: var(--white-color);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.leaderboard-header {
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    font-weight: 700;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--secondary-color);
+    margin-bottom: 1rem;
+    text-align: left;
+}
+
+#leaderboard-list {
+    list-style: none;
+}
+
+#leaderboard-list li {
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid #eee;
+    font-size: 1.1rem;
+    text-align: left;
+    align-items: center;
+}
+
+#leaderboard-list li:nth-child(1) { background-color: #ffd70033; } /* Gold */
+#leaderboard-list li:nth-child(2) { background-color: #c0c0c033; } /* Silver */
+#leaderboard-list li:nth-child(3) { background-color: #cd7f3233; } /* Bronze */
+
+.player-name {
+    font-weight: 600;
+}
+
+footer {
+    background-color: #222;
+    color: var(--light-text-color);
+    text-align: center;
+    padding: 1.5rem 5%;
+}
