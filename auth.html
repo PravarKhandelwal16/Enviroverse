@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join EnviroVerse</title>
+    <link rel="stylesheet" href="auth.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="simple-header">
+        <a href="index.html" class="logo">EnviroVerse 🌱</a>
+    </header>
+
+    <div class="auth-container">
+        <div class="form-toggle">
+            <button id="show-login-btn" class="toggle-btn active">Login</button>
+            <button id="show-signup-btn" class="toggle-btn">Sign Up</button>
+        </div>
+
+        <form id="login-form" class="auth-form">
+            <h2>Welcome Back, Eco-Warrior!</h2>
+            <div class="form-group">
+                <label for="login-email">Email</label>
+                <input type="email" id="login-email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="login-password">Password</label>
+                <input type="password" id="login-password" name="password" required>
+            </div>
+            <a href="#" class="forgot-password">Forgot Password?</a>
+            <button type="submit" class="cta-button">Login</button>
+            <p class="switch-form-text">
+                Don't have an account? <a href="#" id="switch-to-signup">Sign Up</a>
+            </p>
+        </form>
+
+        <form id="signup-form" class="auth-form hidden">
+            <h2>Join the EnviroVerse!</h2>
+            <div class="form-group">
+                <label for="signup-username">Username</label>
+                <input type="text" id="signup-username" name="username" required>
+            </div>
+            <div class="form-group">
+                <label for="signup-email">Email</label>
+                <input type="email" id="signup-email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="signup-password">Password</label>
+                <input type="password" id="signup-password" name="password" required>
+            </div>
+             <div class="form-group">
+                <label for="signup-confirm-password">Confirm Password</label>
+                <input type="password" id="signup-confirm-password" name="confirm-password" required>
+            </div>
+            <button type="submit" class="cta-button">Create Account</button>
+            <p class="switch-form-text">
+                Already have an account? <a href="#" id="switch-to-login">Login</a>
+            </p>
+        </form>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>
